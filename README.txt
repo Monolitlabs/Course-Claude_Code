@@ -45,13 +45,15 @@ Before the session, once
    and /ticket from Session 1.
 
 4. In the Claude desktop app, Code tab: Choose environment > New environment > Local, name it
-   lotus-ops-s2, and add the folders lotus-ops (first), 4-review, 5-guardrails and team-skills from
-   this download. Not connect, and not setup.
+   lotus-ops-s2, and add the folders lotus-ops FIRST, then 4-review, 5-guardrails and team-skills from
+   this download. Not connect, not setup, not 2-service-health (Prompt 4 attaches its files in the Claude app).
+   lotus-ops must be first: it is where Claude works and writes files.
 
 The prompts
 -----------
 
 The prompts are not in this download. Read them on GitHub, on the branch prompt, folder s2:
 https://github.com/Monolitlabs/Course-Claude_Code/tree/prompt/s2
-One file per block, numbered in the order you run them. Copy each prompt into the Claude desktop app;
-do not type it.
+One file per block. Each prompt has a large number (0, 1, 1a, 2 ...) and says above it where to send it
+and which mode to use. Copy each prompt whole; do not type or edit it. Prompt 0, at the start of the session,
+checks that Claude is working in this lotus-ops.

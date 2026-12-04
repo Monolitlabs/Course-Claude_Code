@@ -18,5 +18,5 @@ On some machines the command is python3, or py on Windows. Check it with
 
 which prints nothing when it works.
 
-Do not add this folder to the lotus-ops environment. Prompt 6, in prompts/3-connect.md, connects the server
+Do not add this folder to the lotus-ops environment. Prompt 3, in s2/3-connect.md on the branch prompt, connects the server
 to lotus-ops by its path.
