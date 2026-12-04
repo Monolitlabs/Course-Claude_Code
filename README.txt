@@ -13,7 +13,7 @@ setup               setup_session_2.py, and what it puts in lotus-ops (session-1
 5-guardrails        Six ways to try to get round your own set-up, with a ticket, a vendor sample and a skill
                     from outside the team (wifi-voucher).
 connect             The guest helpdesk, as a small MCP server you connect to lotus-ops.
-team-skills         The team's /ticket skill, ready-made. setup already puts it in lotus-ops.
+team-skills         The team's /ticket skill, ready-made. setup already puts it on main: needed only as a fallback.
 6-stretch           A plugin to ship, and an agent to design. Optional.
 
 Before the session, once
@@ -31,7 +31,8 @@ Before the session, once
        python setup_session_2.py
 
    It says "Ready" and names the branches: main, fix/TICKET-101-peak-end, chore/claude-setup
-   and feat/TICKET-102-coral-point. You are on chore/claude-setup.
+   and feat/TICKET-102-coral-point. You are on main, which has the team's hook, permission rules
+   and /ticket from Session 1.
 
 3. In the Claude desktop app, Code tab: Choose environment > New environment > Local, name it
    lotus-ops-s2, and add the folders lotus-ops (first), 4-review, 5-guardrails and team-skills from

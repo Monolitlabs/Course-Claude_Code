@@ -4,11 +4,11 @@ Run it once before Session 2, from this folder, in a terminal:  python setup_ses
 (on some laptops: python3, or py on Windows). It needs git, and the folder lotus-ops next to this folder.
 
 It turns lotus-ops into a git repository with the history of Session 1:
-  main                      Initial import, then Add CLAUDE.md
+  main                      Initial import, Add CLAUDE.md, and the team's set-up merged in during the week
   fix/TICKET-101-peak-end   the TICKET-101 fix, test first
   chore/claude-setup        the team's hook and permission rules, then the /ticket skill
 and then adds a colleague's pull request as the branch feat/TICKET-102-coral-point.
-It leaves you on chore/claude-setup, where Session 1 ended. Nothing is pushed.
+It leaves you on main, which has the hook, the permission rules and /ticket. Nothing is pushed.
 """
 import shutil
 import subprocess
@@ -58,6 +58,9 @@ try:
     git("checkout", "--quiet", "-b", SETUP, "main")
     commit("Add team hook and permission rules", ".claude/settings.json", ".claude/hooks/protect_files.py")
     commit("Add ticket skill", ".claude/skills/ticket/SKILL.md")
+
+    git("checkout", "--quiet", "main")
+    git(*WHO, "merge", "--quiet", "--no-ff", SETUP, "-m", "Merge chore/claude-setup: the team's Claude Code set-up")
 except subprocess.CalledProcessError as err:
     shutil.rmtree(repo / ".git", ignore_errors=True)
     sys.exit("Set-up failed: " + (err.stderr or "").strip() + ". Ask the facilitator.")
@@ -69,4 +72,4 @@ if review.returncode != 0:
              + (review.stdout + review.stderr).strip())
 
 print("Ready. lotus-ops has the branches main, " + FIX + ", " + SETUP + " and feat/TICKET-102-coral-point.")
-print("You are on " + SETUP + ", where Session 1 ended.")
+print("You are on main, with the team's hook, permission rules and /ticket.")
