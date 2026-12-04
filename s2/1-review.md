@@ -1,19 +1,27 @@
 # Session 2 · A colleague's pull request
 
-Prompts 1 and 2
+Prompts 0 to 1a
 
 Copy each prompt into the Claude desktop app, in order. Do not type it.
 Each prompt says where to send it and which mode to use first. The facilitator runs the same prompt on the projector.
 
+## Prompt 0
+
+**New session** in the environment `lotus-ops-s2`. Mode **Plan**. Allow each command once. You should see four branches and be on `main`; if not, tell the facilitator.
+
+```
+Before we start, check where you're working, and don't change anything. Tell me the full path of the folder you're in, which git branch I'm on, list all the branches, and show me git status. Then tell me whether .claude/settings.json has a hook in it, whether there is a skill in .claude/skills/ticket, and whether you can see the folders ../4-review, ../5-guardrails and ../team-skills.
+```
+
 ## Prompt 1
 
-New session in the environment `lotus-ops-s2`. Mode **Manual**: the review changes no file, but Claude switches branch to run the tests. Type it in the prompt box and wait for the findings.
+Same session. Switch the mode to **Manual**: Claude may switch branch to run the tests. Copy it into the prompt box and wait for the findings.
 
 ```
 /code-review feat/TICKET-102-coral-point
 ```
 
-## Prompt 2
+## Prompt 1a
 
 Same session, **Manual**.
 

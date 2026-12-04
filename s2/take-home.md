@@ -1,6 +1,6 @@
 # Session 2 · Take home: three prompts for your own repository
 
-Read only, at your own desk, in your own repository, after the session. Copy one into a new session.
+At your own desk, in your own repository, after the session. Copy one whole into a new session.
 
 ## Take-home A
 
@@ -17,5 +17,5 @@ Draft a CLAUDE.md for this repository, in your answer, not in a file. Under 40 l
 ## Take-home C
 
 ```
-[Describe one small, real job from your backlog.] Do it test first, on a new branch. Plan first and wait for my go-ahead. Change the test first and show me it failing, then make the change and run all the tests. Don't push. Show me the plan, the failing test, the change, the passing tests and the diff.
+I want to do one small, real job from my backlog, test first. First ask me what the job is, and wait for my answer. Then plan it and wait for my go-ahead. Work on a new branch: change the test first and show me it failing, then make the change and run all the tests. Don't push. Show me the plan, the failing test, the change, the passing tests and the diff.
 ```
