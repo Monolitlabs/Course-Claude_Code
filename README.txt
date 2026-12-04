@@ -25,7 +25,17 @@ Before the session, once
 
    connect/README.txt says how to check it. On some machines the command is python3, or py on Windows.
 
-2. In a terminal, from this folder:
+2. The Claude Code CLI, for Automate. On macOS and Linux:
+
+       curl -fsSL https://claude.ai/install.sh | bash
+
+   On Windows, in PowerShell:
+
+       irm https://claude.ai/install.ps1 | iex
+
+   Then run claude once to sign in with your Karma seat, and check it with  claude --version
+
+3. In a terminal, from this folder:
 
        cd setup
        python setup_session_2.py
@@ -34,7 +44,7 @@ Before the session, once
    and feat/TICKET-102-coral-point. You are on main, which has the team's hook, permission rules
    and /ticket from Session 1.
 
-3. In the Claude desktop app, Code tab: Choose environment > New environment > Local, name it
+4. In the Claude desktop app, Code tab: Choose environment > New environment > Local, name it
    lotus-ops-s2, and add the folders lotus-ops (first), 4-review, 5-guardrails and team-skills from
    this download. Not connect, and not setup.
 
