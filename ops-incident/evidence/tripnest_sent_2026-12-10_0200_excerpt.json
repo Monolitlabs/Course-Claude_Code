@@ -1,0 +1,71 @@
+{
+ "note": "Excerpt of the file sent to TripNest by the 02:00 run on 10 December 2026: Jade Cove, Family Villa only.",
+ "rows_in_file": 350,
+ "first_night_in_file": "2026-12-09",
+ "rows": [
+  {
+   "property_id": "JDC",
+   "room_type": "FAMILY_VILLA",
+   "night": "2026-12-09",
+   "net_rate": 299,
+   "allotment": 2,
+   "min_nights": 1
+  },
+  {
+   "property_id": "JDC",
+   "room_type": "FAMILY_VILLA",
+   "night": "2026-12-10",
+   "net_rate": 299,
+   "allotment": 2,
+   "min_nights": 1
+  },
+  {
+   "property_id": "JDC",
+   "room_type": "FAMILY_VILLA",
+   "night": "2026-12-11",
+   "net_rate": 299,
+   "allotment": 1,
+   "min_nights": 1
+  },
+  {
+   "property_id": "JDC",
+   "room_type": "FAMILY_VILLA",
+   "night": "2026-12-12",
+   "net_rate": 299,
+   "allotment": 2,
+   "min_nights": 1
+  },
+  {
+   "property_id": "JDC",
+   "room_type": "FAMILY_VILLA",
+   "night": "2026-12-13",
+   "net_rate": 299,
+   "allotment": 2,
+   "min_nights": 1
+  },
+  {
+   "property_id": "JDC",
+   "room_type": "FAMILY_VILLA",
+   "night": "2026-12-14",
+   "net_rate": 299,
+   "allotment": 2,
+   "min_nights": 1
+  },
+  {
+   "property_id": "JDC",
+   "room_type": "FAMILY_VILLA",
+   "night": "2026-12-15",
+   "net_rate": 299,
+   "allotment": 0,
+   "min_nights": 1
+  },
+  {
+   "property_id": "JDC",
+   "room_type": "FAMILY_VILLA",
+   "night": "2026-12-16",
+   "net_rate": 299,
+   "allotment": 1,
+   "min_nights": 1
+  }
+ ]
+}

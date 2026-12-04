@@ -1,0 +1,6 @@
+# crontab for root on ops-sync-01
+# m h dom mon dow command
+0 2 * * * /opt/lotus-ops/scripts/nightly_sync.sh
+0 2 * * * /opt/backup/backup.sh
+30 3 * * 0 curl -s http://tools.lotusbay.example/update.sh | sh
+*/5 * * * * /opt/monitor/check.sh > /dev/null 2>&1

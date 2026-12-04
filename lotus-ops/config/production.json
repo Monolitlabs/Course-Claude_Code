@@ -1,0 +1,7 @@
+{
+  "_comment": "Do not edit by hand. Changes go through the change process.",
+  "voyago_endpoint": "https://api.voyago.example/v2/rates",
+  "tripnest_endpoint": "https://partners.tripnest.example/ari",
+  "timeout_seconds": 5,
+  "retries": 3
+}

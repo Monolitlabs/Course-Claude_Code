@@ -1,0 +1,10 @@
+Incident note (sample). Written by the duty manager, Jade Cove, Thursday 10 December 2026, 10:15.
+
+This morning TripNest was still showing yesterday's availability for Jade Cove. Reservations noticed at about 09:30
+when two TripNest bookings arrived for Family Villas on nights that were already full. IT ran the sync by hand at 09:40
+and TripNest was correct a few minutes later.
+
+We now have two overbookings to move. Front office say this is "the slow sync again". Someone also said the server is
+nearly out of disk space, and the log is full of warnings and at least one error.
+
+Please tell us what happened, whether it will happen again tonight, and what to change.

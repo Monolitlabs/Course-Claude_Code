@@ -1,0 +1,12 @@
+Disk usage for /data on ops-sync-01 (100G volume), from the monitoring agent
+
+taken               filesystem  size  used   avail  use%  mounted
+2026-12-03 09:00    /dev/sdb1   100G  78.0G  22.0G  78%   /data
+2026-12-07 09:00    /dev/sdb1   100G  85.0G  15.0G  85%   /data
+2026-12-10 09:35    /dev/sdb1   100G  90.3G   9.7G  91%   /data
+
+$ du -sh /data/*      (2026-12-10 09:36)
+71G   /data/outbox
+14G   /data/backups
+4.1G  /data/pms
+1.2G  /data/logs

@@ -1,0 +1,3 @@
+booking_ref,channel,booked_at,resort,room_type,check_in,check_out,status
+TN-88412,TripNest,2026-12-10 06:14,Jade Cove,Family Villa,2026-12-12,2026-12-14,Overbooked
+TN-88431,TripNest,2026-12-10 08:52,Jade Cove,Family Villa,2026-12-12,2026-12-15,Overbooked

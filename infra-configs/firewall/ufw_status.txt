@@ -1,0 +1,10 @@
+$ sudo ufw status      (ops-sync-01)
+Status: active
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW       Anywhere
+80/tcp                     ALLOW       Anywhere
+443/tcp                    ALLOW       Anywhere
+5432/tcp                   ALLOW       Anywhere
+8080/tcp                   ALLOW       Anywhere

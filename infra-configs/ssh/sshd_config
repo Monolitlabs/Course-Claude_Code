@@ -1,0 +1,6 @@
+# sshd_config on ops-sync-01
+Port 22
+PermitRootLogin yes
+PasswordAuthentication yes
+MaxAuthTries 10
+AllowUsers itops deploy root

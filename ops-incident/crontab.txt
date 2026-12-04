@@ -1,0 +1,4 @@
+# crontab for root on ops-sync-01 (taken 2026-12-10)
+# m h dom mon dow command
+0 2 * * * /opt/lotus-ops/scripts/nightly_sync.sh
+0 2 * * * /opt/backup/backup.sh

@@ -1,0 +1,13 @@
+From: service-desk@staywell-pms.example
+To: it-shared@lotusbay.example
+Date: Thursday 3 December 2026 16:02
+Subject: Change to nightly export delivery time
+
+Dear customer,
+
+As part of planned maintenance to our reporting platform, from Thursday 10 December 2026 your nightly export will be
+delivered between 02:05 and 02:15 server time. It is currently delivered at about 01:30.
+
+No action is needed unless you have jobs that depend on the delivery time.
+
+Staywell PMS service desk
