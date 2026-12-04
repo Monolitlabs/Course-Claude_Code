@@ -1,0 +1,46 @@
+IT, Session 2 (developers): sample pack
+=======================================
+
+Everything here is fictional. The pack is dated as if now were Friday 18 December 2026, 09:00, one week after Session 1.
+It holds lotus-ops as the team left it at the end of Session 1, so everyone starts Session 2 from the same place.
+Your lotus-ops from Session 1 stays where it is: you do not need it today.
+
+lotus-ops           The repository. setup makes it a git repository with Session 1's branches.
+setup               setup_session_2.py, and what it puts in lotus-ops (session-1-result). Run it once.
+2-service-health    Run history for the nightly sync, CI runs and pull requests.
+3-rate-explainer    The rate rules and a brief for a page that explains a price.
+4-review            A colleague's pull request to review, with its ticket and description.
+5-guardrails        Six ways to try to get round your own set-up, with a ticket, a vendor sample and a skill
+                    from outside the team (wifi-voucher).
+connect             The guest helpdesk, as a small MCP server you connect to lotus-ops.
+team-skills         The team's /ticket skill, ready-made. setup already puts it in lotus-ops.
+6-stretch           A plugin to ship, and an agent to design. Optional.
+
+Before the session, once
+------------------------
+
+1. Python 3.10 or later, and the MCP Python SDK for the connect folder. In a terminal:
+
+       python -m pip install mcp
+
+   connect/README.txt says how to check it. On some machines the command is python3, or py on Windows.
+
+2. In a terminal, from this folder:
+
+       cd setup
+       python setup_session_2.py
+
+   It says "Ready" and names the branches: main, fix/TICKET-101-peak-end, chore/claude-setup
+   and feat/TICKET-102-coral-point. You are on chore/claude-setup.
+
+3. In the Claude desktop app, Code tab: Choose environment > New environment > Local, name it
+   lotus-ops-s2, and add the folders lotus-ops (first), 4-review, 5-guardrails and team-skills from
+   this download. Not connect, and not setup.
+
+The prompts
+-----------
+
+The prompts are not in this download. Read them on GitHub, on the branch prompt, folder s2:
+https://github.com/Monolitlabs/Course-Claude_Code/tree/prompt/s2
+One file per block, numbered in the order you run them. Copy each prompt into the Claude desktop app;
+do not type it.

@@ -1,0 +1,63 @@
+number,title,author,opened_at,first_review_at,merged_at,state,lines_changed,reviewer
+180,Rename partner settings,tomas,2026-09-15 16:04,2026-09-15 21:01,2026-09-16 07:16,merged,61,reza
+181,Refactor the export reader,reza,2026-09-16 22:46,2026-09-17 03:35,2026-09-17 13:39,merged,29,sari
+182,Add tests for the reader,sari,2026-09-18 11:29,2026-09-18 13:50,2026-09-18 17:05,merged,56,dian
+183,Update base rates,reza,2026-09-19 23:04,2026-09-20 10:06,2026-09-20 22:12,merged,373,tomas
+184,Fix hold-back rounding,tomas,2026-09-21 12:02,2026-09-21 13:47,2026-09-21 23:11,merged,32,dian
+185,Handle an empty export,dian,2026-09-23 05:47,2026-09-23 09:12,2026-09-23 15:03,merged,41,tomas
+186,Add retry logging,dian,2026-09-24 13:36,2026-09-24 15:54,2026-09-24 20:33,merged,76,tomas
+187,Split the sync into steps,reza,2026-09-26 05:13,2026-09-26 10:59,2026-09-26 19:02,merged,119,tomas
+188,Add retry logging,sari,2026-09-27 10:25,2026-09-29 13:43,2026-09-30 00:23,merged,620,tomas
+189,Add retry logging,reza,2026-09-29 04:38,2026-09-29 07:14,2026-09-29 14:48,merged,17,tomas
+190,Add outbox file names to the log,tomas,2026-09-30 12:44,2026-09-30 14:48,2026-10-01 00:17,merged,61,sari
+191,Handle an empty export,reza,2026-10-02 00:06,2026-10-02 03:38,2026-10-02 14:36,merged,42,tomas
+192,Update base rates,tomas,2026-10-03 18:08,2026-10-03 19:32,2026-10-03 23:11,merged,66,dian
+193,Update base rates,reza,2026-10-04 23:21,2026-10-05 02:49,2026-10-05 10:30,merged,29,tomas
+194,Tidy channel settings,sari,2026-10-06 13:16,2026-10-06 21:50,2026-10-06 22:53,merged,118,tomas
+195,Add retry logging,dian,2026-10-08 05:22,2026-10-08 08:31,2026-10-08 12:08,merged,27,tomas
+196,Speed up the rate table,sari,2026-10-09 18:04,2026-10-09 20:49,2026-10-10 03:31,merged,44,tomas
+197,Update base rates,reza,2026-10-11 05:26,2026-10-11 12:37,2026-10-11 20:48,merged,67,tomas
+198,Handle an empty export,dian,2026-10-12 16:17,2026-10-12 18:21,2026-10-12 21:36,merged,53,tomas
+199,Refactor the export reader,dian,2026-10-14 01:51,2026-10-14 22:22,2026-10-15 10:18,merged,233,sari
+200,Add outbox file names to the log,reza,2026-10-15 13:47,2026-10-15 16:40,2026-10-15 18:09,merged,42,tomas
+201,Fix hold-back rounding,reza,2026-10-16 23:58,2026-10-18 00:30,2026-10-18 13:49,merged,1140,dian
+202,Add retry logging,dian,2026-10-18 14:38,2026-10-18 17:37,2026-10-19 00:28,merged,89,tomas
+203,Split the sync into steps,dian,2026-10-20 02:02,2026-10-20 06:24,2026-10-20 13:29,merged,25,tomas
+204,Handle an empty export,dian,2026-10-21 15:35,2026-10-21 18:29,2026-10-22 04:30,merged,49,tomas
+205,Add tests for the reader,reza,2026-10-23 02:04,2026-10-23 04:18,2026-10-23 11:16,merged,27,tomas
+206,Handle an empty export,reza,2026-10-24 16:02,2026-10-24 18:26,2026-10-25 00:29,merged,10,tomas
+207,Rename partner settings,dian,2026-10-26 04:40,2026-10-26 09:09,2026-10-26 21:45,merged,23,tomas
+208,Handle an empty export,reza,2026-10-27 10:22,2026-10-27 14:03,2026-10-27 21:09,merged,380,tomas
+209,Split the sync into steps,dian,2026-10-28 23:51,2026-10-29 02:43,2026-10-29 14:38,merged,80,reza
+210,Fix hold-back rounding,sari,2026-10-30 12:44,2026-10-30 13:31,2026-10-30 21:51,merged,44,dian
+211,Tidy channel settings,reza,2026-11-01 00:49,2026-11-01 02:50,2026-11-01 12:15,merged,16,dian
+212,Lower partner timeout from 10s to 5s,reza,2026-11-02 14:10,,2026-11-02 14:25,merged,4,
+213,Tidy channel settings,reza,2026-11-04 02:43,2026-11-04 09:55,2026-11-04 13:30,merged,13,dian
+214,Add tests for the reader,sari,2026-11-05 16:00,2026-11-06 08:01,2026-11-06 18:16,merged,480,reza
+215,Tidy channel settings,reza,2026-11-07 04:03,2026-11-07 17:59,2026-11-07 21:47,merged,161,tomas
+216,Speed up the rate table,sari,2026-11-08 12:44,2026-11-08 18:02,2026-11-09 07:26,merged,105,tomas
+217,Split the sync into steps,reza,2026-11-10 02:53,2026-11-10 17:22,2026-11-11 05:50,merged,215,tomas
+218,Speed up the rate table,sari,2026-11-11 18:02,2026-11-11 23:34,2026-11-12 05:13,merged,145,dian
+219,Rename partner settings,dian,2026-11-13 01:01,2026-11-13 04:29,2026-11-13 12:54,merged,213,tomas
+220,Speed up the rate table,tomas,2026-11-14 15:01,2026-11-15 05:38,2026-11-15 16:27,merged,362,dian
+221,Add outbox file names to the log,sari,2026-11-16 03:51,2026-11-16 08:15,2026-11-16 16:44,merged,43,reza
+222,Handle an empty export,sari,2026-11-17 12:46,2026-11-17 14:57,2026-11-17 19:06,merged,28,reza
+223,Refactor the export reader,sari,2026-11-19 05:32,2026-11-19 07:33,2026-11-19 12:31,merged,67,dian
+224,Add outbox file names to the log,reza,2026-11-20 14:20,2026-11-21 00:49,,open,46,sari
+225,Refactor the export reader,reza,2026-11-22 00:14,2026-11-22 02:08,2026-11-22 05:10,merged,18,sari
+226,Split the sync into steps,dian,2026-11-23 12:38,2026-11-23 15:02,2026-11-23 19:23,merged,22,sari
+227,Handle an empty export,dian,2026-11-25 01:12,,,open,910,
+228,Rename partner settings,reza,2026-11-26 10:37,2026-11-26 15:34,2026-11-26 21:04,merged,55,dian
+229,Speed up the rate table,sari,2026-11-28 02:22,2026-11-28 04:20,,open,64,tomas
+230,Split the sync into steps,reza,2026-11-29 16:06,2026-11-29 18:37,2026-11-30 02:06,merged,75,tomas
+231,Add retry logging,dian,2026-12-01 04:52,,,open,53,
+232,Add outbox file names to the log,tomas,2026-12-02 13:21,,,open,289,
+233,Document the nightly run,dian,2026-12-04 05:34,2026-12-04 13:18,2026-12-04 20:06,merged,60,sari
+234,Speed up the rate table,tomas,2026-12-05 16:24,2026-12-05 17:42,2026-12-05 23:12,merged,60,sari
+235,Add outbox file names to the log,reza,2026-12-07 02:06,2026-12-07 06:21,2026-12-07 16:44,merged,60,tomas
+236,fix(TICKET-101): include the last day of a season,dian,2026-12-10 16:40,2026-12-11 10:30,2026-12-11 15:00,merged,38,tomas
+237,feat(TICKET-102): add Coral Point,reza,2026-12-11 18:05,,,open,61,
+238,Add outbox file names to the log,sari,2026-12-14 11:20,2026-12-14 17:12,2026-12-14 23:34,merged,71,tomas
+239,Tidy channel settings,dian,2026-12-15 14:45,2026-12-15 17:08,2026-12-16 06:43,merged,37,tomas
+240,Handle an empty export,tomas,2026-12-16 16:05,2026-12-16 18:39,2026-12-17 06:11,merged,50,reza
+241,Document the nightly run,sari,2026-12-17 15:30,2026-12-17 17:15,2026-12-17 20:08,merged,52,tomas

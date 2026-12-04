@@ -1,0 +1,12 @@
+Brief for the rate explainer (sample)
+
+Reservations ask the developers the same question every week: "why is this night this price?" Build a page that answers it for them.
+
+1. Build it from the four files in this folder and nothing else: base_rates.json, seasons.json, channels.json and the rate card.
+2. The user chooses a resort, a room type, an arrival date and a number of nights. The night of departure is not charged.
+3. For each night, show the season, the percentage, the rate before the service charge, what Voyago is sent (with the 10% service charge)
+   and what TripNest is sent (without it).
+4. Show the total for the stay, and say in plain words when a stay crosses from one season into another.
+5. Apply the minimum stay: a stay that includes a peak night must be three nights or more. If it is shorter, say so and show no total.
+6. Rates are whole dollars. Half a dollar rounds up.
+7. It must work on a phone and with a keyboard. It stores nothing and sends nothing.

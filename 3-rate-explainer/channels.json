@@ -1,0 +1,8 @@
+{
+  "voyago": {
+    "holdback": 2
+  },
+  "tripnest": {
+    "holdback": 3
+  }
+}

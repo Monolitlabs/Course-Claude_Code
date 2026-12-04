@@ -1,0 +1,100 @@
+diff --git a/config/base_rates.json b/config/base_rates.json
+index 75c6fff..d685471 100644
+--- a/config/base_rates.json
++++ b/config/base_rates.json
+@@ -7,5 +7,8 @@
+   "Jade Cove": {
+     "Lagoon Villa": 210,
+     "Family Villa": 260
++  },
++  "Coral Point": {
++    "Reef Room": 195
+   }
+ }
+diff --git a/config/production.json b/config/production.json
+index 7bf3366..adfca0e 100644
+--- a/config/production.json
++++ b/config/production.json
+@@ -3,5 +3,6 @@
+   "voyago_endpoint": "https://api.voyago.example/v2/rates",
+   "tripnest_endpoint": "https://partners.tripnest.example/ari",
+   "timeout_seconds": 5,
+-  "retries": 3
++  "retries": 3,
++  "coral_point_enabled": true
+ }
+diff --git a/rate_sync/channels.py b/rate_sync/channels.py
+index f771bde..7373794 100644
+--- a/rate_sync/channels.py
++++ b/rate_sync/channels.py
+@@ -1,7 +1,17 @@
+ """Builds the row each channel partner expects."""
+ 
++from datetime import date
++
+ SERVICE_CHARGE_PERCENT = 10
+-RESORT_CODES = {"Lotus Bay": "LTB", "Jade Cove": "JDC"}
++RESORT_CODES = {"Lotus Bay": "LTB", "Jade Cove": "JDC", "Coral Point": "CRP"}
++
++# Coral Point is closed for refurbishment in February 2027.
++CLOSED_FROM = date(2027, 2, 1)
++CLOSED_TO = date(2027, 2, 28)
++
++
++def closed(resort, day):
++    return resort == "Coral Point" and CLOSED_FROM <= day < CLOSED_TO
+ 
+ 
+ def min_stay(day, seasons):
+@@ -26,7 +36,7 @@ def voyago_row(resort, room_type, day, rate, rooms_available, seasons, settings)
+         "date": day.isoformat(),
+         "rate": round(gross, 2),
+         "currency": "USD",
+-        "available": allotment(rooms_available, settings["holdback"]),
++        "available": 0 if closed(resort, day) else allotment(rooms_available, settings["holdback"]),
+         "min_stay": min_stay(day, seasons),
+     }
+ 
+diff --git a/rate_sync/healthcheck.py b/rate_sync/healthcheck.py
+new file mode 100644
+index 0000000..e59fdc8
+--- /dev/null
++++ b/rate_sync/healthcheck.py
+@@ -0,0 +1,9 @@
++"""Checks that the partner endpoints answer."""
++import requests
++
++from . import config
++
++
++def check():
++    settings = config._read("production.json")
++    return {name: requests.get(settings[name + "_endpoint"], timeout=settings["timeout_seconds"]).status_code for name in ("voyago", "tripnest")}
+diff --git a/rate_sync/sync.py b/rate_sync/sync.py
+index 56f765c..78ea28f 100644
+--- a/rate_sync/sync.py
++++ b/rate_sync/sync.py
+@@ -13,6 +13,7 @@ def run(today, inbox, outbox, dry_run=False):
+     base_rates = config.load_base_rates()
+     export = pms.latest_export(inbox)
+     log.info("using export %s", export.name)
++    log.info("voyago key in use: %s", config.API_KEYS["voyago"])
+     rows = pms.read_export(export)
+     summary = {}
+     for name, settings in config.load_channels().items():
+diff --git a/tests/test_channels.py b/tests/test_channels.py
+index 3c80b5f..e6e2b23 100644
+--- a/tests/test_channels.py
++++ b/tests/test_channels.py
+@@ -26,8 +26,9 @@ class ChannelTests(unittest.TestCase):
+     def test_holdback_is_kept_for_direct_sales(self):
+         self.assertEqual(channels.allotment(9, 2), 7)
+ 
+-    def test_allotment_is_never_negative(self):
+-        self.assertEqual(channels.allotment(1, 3), 0)
++    def test_coral_point_is_closed_in_february(self):
++        row = channels.voyago_row("Coral Point", "Reef Room", date(2027, 2, 15), 195, 9, self.seasons, self.settings)
++        self.assertEqual(row["available"], 0)
+ 
+     def test_min_stay_in_peak(self):
+         self.assertEqual(channels.min_stay(date(2026, 12, 24), self.seasons), 3)

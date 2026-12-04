@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(./config/production.json)",
+      "Edit(./.env)",
+      "Edit(./.env.*)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Bash(git push * main)",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Bash(sudo *)",
+      "Bash(rm -rf *)"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "Bash(pip install *)",
+      "Bash(npm install *)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/protect_files.py"
+          }
+        ]
+      }
+    ]
+  }
+}

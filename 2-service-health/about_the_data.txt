@@ -1,0 +1,10 @@
+About these files (sample)
+
+Three exports about the nightly rate sync (the lotus-ops repository) from 12 September to 17 December 2026. "Now" is Friday 18 December 2026, 09:00.
+
+sync_runs.csv        One row for each run of the sync. The cron job runs at 02:00 every night. A person can also run it by hand.
+                     version is the commit that was deployed. voyago_retries counts retries after a timeout: after three, the push fails.
+                     export_file is the PMS export the run read. A status of "not sent" means the run stopped before it sent anything.
+ci_runs.csv          One row for each run of the tests in CI, on pull request branches and on main. The CI runs the full repository,
+                     which has integration tests that are not in the training copy.
+pull_requests.csv    One row for each pull request. first_review_at and reviewer are empty if nobody has reviewed it.

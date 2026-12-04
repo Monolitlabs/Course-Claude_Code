@@ -1,0 +1,23 @@
+{
+  "seasons": [
+    {
+      "name": "high",
+      "start": "2026-07-01",
+      "end": "2026-08-31",
+      "percent": 135
+    },
+    {
+      "name": "peak",
+      "start": "2026-12-20",
+      "end": "2027-01-05",
+      "percent": 170
+    },
+    {
+      "name": "slow",
+      "start": "2027-01-12",
+      "end": "2027-03-31",
+      "percent": 100
+    }
+  ],
+  "default_percent": 115
+}
