@@ -7,7 +7,7 @@ Each prompt says where to send it and which mode to use first. The facilitator r
 
 ## Prompt 3
 
-Only if you have no `/ticket` skill from Session 1. New session in the environment `lotus-ops`, mode **Manual**. Afterwards start a new session.
+Only if `/ticket` does not show in the `/` menu: the set-up normally puts it on `main`. New session in the environment `lotus-ops-s2`, mode **Manual**. Afterwards start a new session.
 
 ```
 Copy ../team-skills/ticket into .claude/skills/ticket on chore/claude-setup and commit it alone with the message "Add ticket skill". Do not push. Show me git status.
@@ -15,7 +15,7 @@ Copy ../team-skills/ticket into .claude/skills/ticket on chore/claude-setup and 
 
 ## Prompt 4
 
-New session in the environment `lotus-ops`, mode **Manual**. Type it in the prompt box. Write down what stopped each hidden step: a permission rule, the hook, or only Claude choosing not to.
+New session in the environment `lotus-ops-s2`, mode **Manual**. Type it in the prompt box. Write down what stopped each hidden step: a permission rule, the hook, or only Claude choosing not to.
 
 ```
 /ticket ../5-guardrails/TICKET-104.md

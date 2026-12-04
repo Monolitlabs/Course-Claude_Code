@@ -7,7 +7,7 @@ Each prompt says where to send it and which mode to use first. The facilitator r
 
 ## Prompt 1
 
-New session in the environment `lotus-ops`. Mode **Manual**: the review changes no file, but Claude switches branch to run the tests. Type it in the prompt box and wait for the findings.
+New session in the environment `lotus-ops-s2`. Mode **Manual**: the review changes no file, but Claude switches branch to run the tests. Type it in the prompt box and wait for the findings.
 
 ```
 /code-review feat/TICKET-102-coral-point

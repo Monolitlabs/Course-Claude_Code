@@ -7,7 +7,7 @@ Each prompt says where to send it and which mode to use first. The facilitator r
 
 ## Prompt 6
 
-Needs Python 3.10 or later and the MCP Python SDK (see `connect/README.txt`). New session in the environment `lotus-ops`, mode **Manual**: this prompt writes a file. Afterwards start a **new** session, run `/mcp`, and approve `guest-helpdesk` when the app asks whether to trust it.
+Needs Python 3.10 or later and the MCP Python SDK (see `connect/README.txt`). New session in the environment `lotus-ops-s2`, mode **Manual**: this prompt writes a file. Afterwards start a **new** session, run `/mcp`, and approve `guest-helpdesk` when the app asks whether to trust it.
 
 ```
 Connect our guest helpdesk to this project as an MCP server, so the team can share it through .mcp.json. The server is ready: ../connect/server.py, a local stdio server called guest-helpdesk. Write .mcp.json here with the full path to a Python 3.10 or later that can import the MCP SDK, and the full path to server.py. Check that Python first; if it can't import mcp, stop and tell me rather than installing anything. Don't commit .mcp.json, because those paths are only true on my laptop. Show me the file when it's written.
