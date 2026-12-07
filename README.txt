@@ -32,6 +32,8 @@ The prompts
 
 The prompts are not in this download. Read them on GitHub, on the branch prompt, folder s1:
 https://github.com/Monolitlabs/Course-Claude_Code/tree/prompt/s1
-One file per block. Each prompt has a large number (0, 1, 1a, 1b, 2 ...) and says above it where to send it
-and which mode to use. Copy each prompt whole into the Claude desktop app; do not type or edit it.
+One file per block. Each block starts with something to look at yourself first. Each prompt has a large
+number (0, 1, 1a, 2 ...), says above it where to send it and which mode to use, and has questions under it
+to check the result. Copy each prompt whole into the Claude desktop app; do not type or edit it. The one
+exception is Prompt 3, which you write yourself (a ready one is there if you are stuck).
 Never download the prompts into the lotus-ops environment: Claude should not read a prompt before you send it.
